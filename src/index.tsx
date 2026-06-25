@@ -2,6 +2,8 @@
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter } from 'react-router';
 import TopLevelApp from '../src/samples/TopLevelApp';
+import NswInit from './components/Nsw/NswInit';
+import './nsw.scss';
 import './common.css';
 
 const outletElement = document.getElementById('outlet');
@@ -10,7 +12,9 @@ if (outletElement) {
   const root = createRoot(outletElement);
   root.render(
     <BrowserRouter>
-      <TopLevelApp />
+      <NswInit>
+        <TopLevelApp />
+      </NswInit>
     </BrowserRouter>
   );
 }

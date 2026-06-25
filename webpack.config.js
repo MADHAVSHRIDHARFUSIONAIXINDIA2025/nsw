@@ -168,7 +168,19 @@ module.exports = (env, argv) => {
         },
         {
           test: /\.s[a|c]ss$/,
-          use: [{ loader: 'style-loader' }, { loader: 'css-loader' }, { loader: 'sass-loader' }]
+          use: [
+            { loader: 'style-loader' },
+            { loader: 'css-loader' },
+            {
+              loader: 'sass-loader',
+              options: {
+                sassOptions: {
+                  includePaths: [path.resolve(__dirname, 'node_modules')],
+                  quietDeps: true
+                }
+              }
+            }
+          ]
         },
         { test: /\.(png|gif|jpg|cur)$/i, loader: 'url-loader', options: { limit: 8192 } },
         {

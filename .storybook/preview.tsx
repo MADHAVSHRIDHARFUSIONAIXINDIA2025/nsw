@@ -19,7 +19,7 @@ if (!isConstellation) {
 
 setPCoreMocks();
 
-const isDark = String(sdkConfig?.theme).toLowerCase() === 'dark';
+const isDark = String((sdkConfig as any)?.theme).toLowerCase() === 'dark';
 
 const CANVAS_COLOR = (theme as any).backgroundColor || (isDark ? '#060326' : 'whitesmoke');
 

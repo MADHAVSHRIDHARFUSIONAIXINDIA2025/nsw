@@ -1,0 +1,13 @@
+.psdk-actions {
+  height: 6.25rem;
+  display: flex;
+  position: relative;
+  align-items: center;
+  width: 100%;
+}
+
+.psdk-action-buttons {
+  width: 50%;
+  justify-content: center;
+  display: flex;
+}
